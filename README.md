@@ -1,4 +1,4 @@
-<h2 align="left">👋 Hi there! I'm Barcino44</h2>
+<h2 align="left">👋 Hi there! I'm Juan José Barrera Gracia (Barcino44) </h2>
 
 <img alt="Night coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right" width="320"/>
 
@@ -6,7 +6,7 @@
 
 ☁️ &nbsp;I'm training to become a **cloud engineer**.\
 🎓 &nbsp;Telematics Engineering at Universidad ICESI.\
-🎯 nbsp; Mis interests: cloud, SRE (Site Reliability Engineering) an infraestructure.
+🎯 &nbsp;My interests: cloud, SRE (Site Reliability Engineering) an infraestructure.\
 ⚙️ &nbsp;I work with containers, Kubernetes, and infrastructure as code.\
 🛡️ &nbsp;I'm interested in web application security.
 
